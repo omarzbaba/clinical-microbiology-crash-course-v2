@@ -11,6 +11,8 @@ It is a working teaching tool — interactive cases, a scored quiz center, a sea
 
 > **Live site:** see the **GitHub Pages** URL in the repository’s **About** panel (or the deploy section below).
 
+© 2026 **Omar Z Baba, MD**. All rights reserved. See [LICENSE](LICENSE).
+
 ---
 
 ## Highlights
@@ -110,3 +112,13 @@ Published from the `main` branch root:
 The content is an educational synthesis for medical-student teaching, written and then adversarially fact-checked for accuracy, unsafe simplification, and fabrication. It is **not** a clinical protocol and contains **no fabricated citations or invented breakpoint values**.
 
 Antimicrobial selection, susceptibility interpretation, and dosing are institution- and time-dependent. Always confirm against your local antibiogram, current **CLSI**/**EUCAST** breakpoints, current **IDSA** guidance, and your institution’s policies before acting on a patient. See [`PLANNING.md`](PLANNING.md) for the source bodies consulted.
+
+---
+
+## Copyright
+
+**© 2026 Omar Z Baba, MD. All rights reserved.**
+
+The curriculum, written content, question bank, cases, glossary, design system and source code of this dashboard — and their selection and arrangement as a compilation — are the original work of the copyright holder and may not be reproduced, redistributed or adapted without written permission. Reading the published site is permitted; copying, re-hosting or adapting it is not.
+
+Full terms are in [LICENSE](LICENSE). This dashboard is an educational teaching aid, not a clinical protocol, and does not constitute medical advice.
